@@ -1,7 +1,3 @@
-Here’s your **same README with emojis added (clean + professional + attractive)** 👇
-
----
-
 # 👨‍💻 Python and Django Developer
 
 ## 🚀 Introduction
